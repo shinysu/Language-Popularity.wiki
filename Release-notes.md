@@ -20,8 +20,6 @@ The 'name', 'description', 'url', 'forks', 'stars', 'last_pushed date', 'no. of 
 
 * The project is hosted in Heroku. 
 
-* Clone the project and run the app.py 
-
 * The constants.py file contains the file names for the csv files and the GitHub API url.
        
       projects_info_file - to store all the project details retrieved using GitHub API
@@ -31,6 +29,9 @@ The 'name', 'description', 'url', 'forks', 'stars', 'last_pushed date', 'no. of 
 * credentials.py - Generate your Personal Access Token from GitHub and use it here
 
 How to generate Personal Access Token - https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
+
+* Run the app.py file
+
 
 
 
