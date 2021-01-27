@@ -18,15 +18,19 @@ The 'name', 'description', 'url', 'forks', 'stars', 'last_pushed date', 'no. of 
 
 ### How to run?
 
-The project is hosted in Heroku. 
+* The project is hosted in Heroku. 
 
-Clone the project and run the app.py 
+* Clone the project and run the app.py 
 
-The constants.py file contains the file names for the csv files and the GitHub API url.
-       projects_info_file - to store all the project details retrieved using GitHub API
-       modules_file - the output file that contains the modules and count in descending order.
+* The constants.py file contains the file names for the csv files and the GitHub API url.
+       
+      projects_info_file - to store all the project details retrieved using GitHub API
+       
+      modules_file - the output file that contains the modules and count in descending order.
 
+* credentials.py - Generate your Personal Access Token from GitHub and use it here
 
+How to generate Personal Access Token - https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
 
 
 
