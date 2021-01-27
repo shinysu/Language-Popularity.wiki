@@ -28,7 +28,7 @@
 
 * credentials.py - Generate your Personal Access Token from GitHub and use it here
 
-How to generate Personal Access Token - https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
+      How to generate Personal Access Token - https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
 
 * Run the app.py file
 
