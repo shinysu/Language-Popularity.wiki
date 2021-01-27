@@ -14,4 +14,20 @@ The 'name', 'description', 'url', 'forks', 'stars', 'last_pushed date', 'no. of 
 2. Using the url of the projects stored in the csv, the requirements file for the project is scanned and all the modules are stored in a database
 
 3. The count of each module in the database is obtained. The module names and the number of occurrences of the module is stored in descending order in a csv file
+
+
+### How to run?
+
+The project is hosted in Heroku. 
+
+Clone the project and run the app.py 
+
+The constants.py file contains the file names for the csv files and the GitHub API url.
+       projects_info_file - to store all the project details retrieved using GitHub API
+       modules_file - the output file that contains the modules and count in descending order.
+
+
+
+
+
  
