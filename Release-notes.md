@@ -20,7 +20,7 @@
 
 * The project is hosted in Heroku. 
 
-* The constants.py file contains the file names for the csv files and the GitHub API url.
+* The constants.py file contains the file names for the csv files (you can change the file names here) and the GitHub API url.
        
       projects_info_file - to store all the project details retrieved using GitHub API
        
