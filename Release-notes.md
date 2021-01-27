@@ -4,11 +4,11 @@
 
 1. Uses GitHub API to get the top starred Python projects from GitHub
 
- Query parameters:- Language: Python, achieved: False
+      Query parameters:- Language: Python, achieved: False
 
- The repos will be sorted in descending order of the star count.
+      The repos will be sorted in descending order of the star count.
 
-The 'name', 'description', 'url', 'forks', 'stars', 'last_pushed date', 'no. of contributors' of the projects are collected in a csv file
+      The 'name', 'description', 'url', 'forks', 'stars', 'last_pushed date', 'no. of contributors' of the projects are collected in a csv     file
 
 
 2. Using the url of the projects stored in the csv, the requirements file for the project is scanned and all the modules are stored in a database
