@@ -18,7 +18,7 @@
 
 ### How to run?
 
-* The project is hosted in Heroku. 
+* The database is hosted on Heroku. 
 
 * The constants.py file contains the file names for the csv files (you can change the file names here) and the GitHub API url.
        
@@ -31,6 +31,14 @@
       How to generate Personal Access Token - https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
 
 * Run the app.py file
+
+Note:
+
+To run the app using your local database
+
+* Change the db credentials in db_secrets.py
+
+* Run create_db.py to create the db tables with the appropriate schema
 
 
 
