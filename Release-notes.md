@@ -4,7 +4,7 @@
 
 1. Uses GitHub API to get the top starred Python projects from GitHub
 
-      * Query parameters:- Language: Python, achieved: False
+      * Query parameters:- Language: Python, archieved: False
 
       * The repos will be sorted in descending order of the star count.
 
